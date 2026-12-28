@@ -6,6 +6,7 @@ collection:
   id: feko-cable-emc
 render:
   diagrams: mermaid
+date: 2026-05-20 14:16:00
 ---
 
 外层屏蔽网挡的是外部场，管不了**同一捆线束里的互相串扰（Crosstalk）**。比如开关电源线和传感器信号线并排包在一层屏蔽里，高频分量会通过寄生电容和互感直接耦合到邻线上。

@@ -6,6 +6,7 @@ collection:
   id: feko-cable-emc
 render:
   diagrams: mermaid
+date: 2026-05-19 15:08:00
 ---
 
 刚接触电磁仿真时，碰到线缆干扰问题，第一反应通常是直接建 3D 圆柱模型，连着机箱一起丢进全波求解器（HFSS、CST 之类）硬算。真跑起来大概率会卡在划分网格或内存不足（Out of Memory）上。

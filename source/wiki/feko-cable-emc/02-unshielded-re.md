@@ -6,6 +6,7 @@ collection:
   id: feko-cable-emc
 render:
   diagrams: mermaid
+date: 2026-05-19 15:11:00
 ---
 
 没有屏蔽层的电源线或信号线跑高频信号时，本身就相当于一根发射天线，容易导致 **辐射发射（RE）** 超标。

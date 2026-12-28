@@ -6,6 +6,7 @@ collection:
   id: feko-cable-emc
 render:
   diagrams: mermaid
+date: 2026-05-20 14:20:00
 ---
 
 前面几章一直放在平坦的理想无限大地平面上算，适合看清基本物理现象；真到了项目里，线束都是贴着金属车身、底盘或机舱外壳走的。

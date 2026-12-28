@@ -6,6 +6,7 @@ collection:
   id: feko-cable-emc
 render:
   diagrams: mermaid
+date: 2026-05-20 13:58:00
 ---
 
 对付外部强场辐照，最直接的做法是加金属屏蔽层。不过屏蔽效果并不是“包了金属皮就一定稳”，高频下要看厚度和**趋肤深度** $\delta$ 的比值：

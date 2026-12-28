@@ -6,6 +6,7 @@ collection:
   id: feko-cable-emc
 render:
   diagrams: mermaid
+date: 2026-05-19 15:00:00
 ---
 
 在航天器舱体、新能源汽车和工业机柜里，长线束几乎是最容易出 EMC 问题的地方：内部高频噪声顺着线缆往外辐射（RE），外部射频场又会把线缆当接收天线感应出干扰电压（RS），同一捆线里还可能互相串扰（Crosstalk）。
