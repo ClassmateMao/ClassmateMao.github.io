@@ -12,8 +12,8 @@ leftbar:
     image:
       src: /images/avatar.png
       variant: avatar
-    name: ClassmateMao
-    tagline: 技术分享 · 软件教程
+    name: ALiang
+    tagline: 把每一次试错与收获，留给后来的人
     href: /
   menu_columns: 1
   menu:

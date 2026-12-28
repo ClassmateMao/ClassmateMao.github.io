@@ -3,14 +3,14 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: ClassmateMao 的技术小站
-subtitle: 技术分享 · 软件教程 · 实用工具
+title: ALiang 的技术小站
+subtitle: 把每一次试错与收获，留给后来的人
 description: 记录技术分享、软件使用教程与效率工具折腾笔记
 keywords: 技术分享,软件教程,效率工具,Hexo
-author: ClassmateMao
+author: ALiang
 language: zh-CN
 timezone: Asia/Shanghai
-favicon: /images/favicon.png
+favicon: /images/favicon.png?v=2
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
