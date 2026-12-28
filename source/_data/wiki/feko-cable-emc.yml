@@ -1,0 +1,25 @@
+name: Feko 线缆 EMC 仿真实战
+tagline: 从 MoM + MTL 原理到整车级线束混合仿真
+description: Altair Feko 线缆 EMC 仿真笔记与实操算例：涵盖多尺度原理、无屏蔽线缆 RE/RS、屏蔽层趋肤效应、双芯串扰 S 参数（含官方手册勘误）与 3D 整车混合仿真。
+cover: https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-wiki-cover.jpg
+icon: https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-wiki-icon.png
+tags:
+  - Feko
+  - 电磁兼容
+  - 线缆仿真
+active_menu: wiki
+route:
+  path: wiki/feko-cable-emc/
+navigation:
+  tree:
+    专栏导读:
+      - index
+    原理解析:
+      - 01-why-cable-simulation
+    基础实战（理想地平面）:
+      - 02-unshielded-re
+      - 03-unshielded-rs
+      - 04-shielded-rs-skin-effect
+      - 05-crosstalk-s-parameters
+    进阶实战（整车级混合仿真）:
+      - 06-vehicle-level-emi

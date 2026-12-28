@@ -97,7 +97,7 @@ footer:
     - title: 教程
       items:
         - '[软件教程专栏](/wiki/)'
-        - '[常用软件教程指南](/wiki/software-guide/)'
+        - '[Feko 线缆 EMC 仿真实战](/wiki/feko-cable-emc/)'
     - title: 交流
       items:
         - '[留言板](/guestbook/)'
@@ -118,6 +118,7 @@ profiles:
 article:
   style: tech
   listing:
+    pinned_layout: flat
     show_tags: true
   category_colors:
     技术分享: '#0F766E'

@@ -191,14 +191,18 @@
 
 .md-table-scroll > table:not([class]) tr {
   white-space: normal;
-  word-break: break-word;
+  word-break: normal;
+}
+
+.md-table-scroll > table:not([class]) th {
+  white-space: nowrap;
 }
 
 .md-table-scroll > table:not([class]) th,
 .md-table-scroll > table:not([class]) td {
   padding: 8px 12px;
   white-space: normal;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 
 .md-table-scroll > table:not([class]) th[style*="center"],
@@ -208,7 +212,7 @@
 
 .md-table-scroll > table:not([class]) td code {
   white-space: normal;
-  word-break: break-all;
+  overflow-wrap: break-word;
 }
 
 /* 文章图片鼠标悬停显示放大镜指针，提示可点击灯箱放大 */

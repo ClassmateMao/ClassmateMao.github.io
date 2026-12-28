@@ -20,6 +20,348 @@
         ]
       }
     },
+    "https://classmatemao.github.io/images/feko/feko-02-01-u-path-3d.png": {
+      "updatedAt": "2026-12-28T13:50:01.403Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 760
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          37.8644,
+          35.7234,
+          18.5025,
+          0.1793
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-02-02-re-schematic.png": {
+      "updatedAt": "2026-12-28T13:50:01.390Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 640
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          51.1742,
+          5.6212,
+          94.9216,
+          1
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-02-03-re-nearfield-300mhz.png": {
+      "updatedAt": "2026-12-28T13:50:01.405Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 760
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          44.5108,
+          14.4028,
+          17.8185,
+          0.1991
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-02-04-re-farfield-3d.png": {
+      "updatedAt": "2026-12-28T13:50:01.431Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 760
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          70.0969,
+          30.2731,
+          16.132,
+          0.1711
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-03-01-planewave-setup.png": {
+      "updatedAt": "2026-12-28T13:50:01.480Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 760
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          33.8808,
+          31.685,
+          24.6797,
+          0.2204
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-03-02-rs-schematic.png": {
+      "updatedAt": "2026-12-28T13:50:01.483Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 640
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          42.9282,
+          18.0072,
+          94.1487,
+          1
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-03-03-rs-voltage-compare.png": {
+      "updatedAt": "2026-12-28T13:50:01.472Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 624,
+        "height": 445
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          75.426,
+          1.0804,
+          95.876,
+          1
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-04-01-shield-bundle-crosssection.png": {
+      "updatedAt": "2026-12-28T13:50:01.427Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 720
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          26.4747,
+          37.234,
+          91.8646,
+          1
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-04-02-shield-schematic.png": {
+      "updatedAt": "2026-12-28T13:50:01.425Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 640
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          28.937,
+          35.5109,
+          93.7268,
+          1
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-04-04-skin-effect-curves.png": {
+      "updatedAt": "2026-12-28T13:50:01.444Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 624,
+        "height": 445
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          354.4696,
+          4.8821,
+          95.7818,
+          1
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-05-01-bundle-2core-crosssection.png": {
+      "updatedAt": "2026-12-28T13:50:01.455Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 720
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          30.275,
+          24.4053,
+          92.5029,
+          1
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-05-02-sparam-schematic.png": {
+      "updatedAt": "2026-12-28T13:50:01.457Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 640
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          28.1206,
+          34.4617,
+          93.063,
+          1
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-05-04-s21-crosstalk-curve.png": {
+      "updatedAt": "2026-12-28T13:50:01.460Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 624,
+        "height": 445
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          327.2069,
+          2.0638,
+          96.2564,
+          1
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-06-01-car-antenna-harness-3d.png": {
+      "updatedAt": "2026-12-28T13:50:01.505Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 760
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          35.5483,
+          24.3607,
+          14.5292,
+          0.1857
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-06-02-vehicle-schematic.png": {
+      "updatedAt": "2026-12-28T13:50:01.491Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 640
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          42.7113,
+          15.4699,
+          93.0865,
+          1
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-06-03-car-farfield-125mhz.png": {
+      "updatedAt": "2026-12-28T13:50:01.509Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 760
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          56.357,
+          29.3417,
+          16.0311,
+          0.1743
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-wiki-cover.jpg": {
+      "updatedAt": "2026-12-28T14:03:15.366Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 864,
+        "height": 1152
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          195.4402,
+          5.8231,
+          13.8559,
+          1
+        ]
+      }
+    },
+    "https://classmatemao.github.io/images/feko/feko-wiki-icon.png": {
+      "updatedAt": "2026-12-28T14:03:15.353Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 128,
+        "height": 128
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          133.468,
+          20.4123,
+          23.9223,
+          0.8483
+        ]
+      }
+    },
     "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images@main/img/demo-banner.png": {
       "updatedAt": "2026-12-28T11:11:27.102Z",
       "error": "HTTP 404",
@@ -60,6 +402,348 @@
           39.079,
           90.9813,
           0.998
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-02-01-u-path-3d.png": {
+      "updatedAt": "2026-12-28T14:18:01.617Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 760
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          37.8644,
+          35.7234,
+          18.5025,
+          0.1793
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-02-02-re-schematic.png": {
+      "updatedAt": "2026-12-28T14:18:02.655Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 640
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          51.1742,
+          5.6212,
+          94.9216,
+          1
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-02-03-re-nearfield-300mhz.png": {
+      "updatedAt": "2026-12-28T14:18:02.406Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 760
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          44.5108,
+          14.4028,
+          17.8185,
+          0.1991
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-02-04-re-farfield-3d.png": {
+      "updatedAt": "2026-12-28T14:18:03.492Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 760
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          70.0969,
+          30.2731,
+          16.132,
+          0.1711
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-03-01-planewave-setup.png": {
+      "updatedAt": "2026-12-28T14:17:58.741Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 760
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          33.8808,
+          31.685,
+          24.6797,
+          0.2204
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-03-02-rs-schematic.png": {
+      "updatedAt": "2026-12-28T14:17:57.646Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 640
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          42.9282,
+          18.0072,
+          94.1487,
+          1
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-03-03-rs-voltage-compare.png": {
+      "updatedAt": "2026-12-28T14:17:57.443Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 624,
+        "height": 445
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          75.426,
+          1.0804,
+          95.876,
+          1
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-04-01-shield-bundle-crosssection.png": {
+      "updatedAt": "2026-12-28T14:17:58.638Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 720
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          26.4747,
+          37.234,
+          91.8646,
+          1
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-04-02-shield-schematic.png": {
+      "updatedAt": "2026-12-28T14:17:58.561Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 640
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          28.937,
+          35.5109,
+          93.7268,
+          1
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-04-04-skin-effect-curves.png": {
+      "updatedAt": "2026-12-28T14:17:59.488Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 624,
+        "height": 445
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          354.4696,
+          4.8821,
+          95.7818,
+          1
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-05-01-bundle-2core-crosssection.png": {
+      "updatedAt": "2026-12-28T14:17:59.543Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 720
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          30.275,
+          24.4053,
+          92.5029,
+          1
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-05-02-sparam-schematic.png": {
+      "updatedAt": "2026-12-28T14:17:59.874Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 640
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          28.1206,
+          34.4617,
+          93.063,
+          1
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-05-04-s21-crosstalk-curve.png": {
+      "updatedAt": "2026-12-28T14:18:00.718Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 624,
+        "height": 445
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          327.2069,
+          2.0638,
+          96.2564,
+          1
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-06-01-car-antenna-harness-3d.png": {
+      "updatedAt": "2026-12-28T14:18:04.994Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 760
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          35.5483,
+          24.3607,
+          14.5292,
+          0.1857
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-06-02-vehicle-schematic.png": {
+      "updatedAt": "2026-12-28T14:18:03.342Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 640
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          42.7113,
+          15.4699,
+          93.0865,
+          1
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-06-03-car-farfield-125mhz.png": {
+      "updatedAt": "2026-12-28T14:18:05.651Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 760
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          56.357,
+          29.3417,
+          16.0311,
+          0.1743
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-wiki-cover.jpg": {
+      "updatedAt": "2026-12-28T14:18:06.024Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 864,
+        "height": 1152
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          195.4402,
+          5.8231,
+          13.8559,
+          1
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-wiki-icon.png": {
+      "updatedAt": "2026-12-28T14:18:05.575Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 128,
+        "height": 128
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          133.468,
+          20.4123,
+          23.9223,
+          0.8483
         ]
       }
     },
