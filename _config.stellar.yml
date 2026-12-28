@@ -8,7 +8,7 @@ leftbar:
   brand:
     search: true
     style: regular
-    ghuser: ClassmateMao
+    ghuser: null
     image:
       src: /images/avatar.png
       variant: avatar
@@ -164,3 +164,7 @@ features:
     provider: katex
   diagrams:
     provider: mermaid
+
+inject:
+  head_end: '<link rel="stylesheet" href="/css/custom.css">'
+  body_end: '<script defer src="/js/leftbar-scroll-hint.js"></script>'

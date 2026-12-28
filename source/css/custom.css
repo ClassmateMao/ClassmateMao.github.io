@@ -1,0 +1,59 @@
+/* 左侧栏列表：清晰的上下可滚动渐变淡出 + 极细滚动条提示 */
+.site-region--leftbar .site-region__viewport {
+  gap: 10px;
+}
+
+.site-region--leftbar .site-region__zone--body {
+  /* 默认覆盖主题的静态弱遮罩与隐藏滚动条 */
+  padding-right: 4px;
+  margin-right: -4px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(128, 128, 128, 0.32) transparent;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+.site-region--leftbar .site-region__zone--body::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.site-region--leftbar .site-region__zone--body::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.site-region--leftbar .site-region__zone--body::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.28);
+  border-radius: 999px;
+}
+
+.site-region--leftbar .site-region__zone--body:hover::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.5);
+}
+
+/* 仅下方有更多内容（处于顶部） */
+.site-region--leftbar .site-region__zone--body[data-scroll-up="false"][data-scroll-down="true"] {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 56px), transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 56px), transparent 100%);
+}
+
+/* 仅上方有更多内容（处于底部） */
+.site-region--leftbar .site-region__zone--body[data-scroll-up="true"][data-scroll-down="false"] {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 44px, #000 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 44px, #000 100%);
+}
+
+/* 上下均有更多内容（处于中间） */
+.site-region--leftbar .site-region__zone--body[data-scroll-up="true"][data-scroll-down="true"] {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 44px, #000 calc(100% - 56px), transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 44px, #000 calc(100% - 56px), transparent 100%);
+}
+
+/* 收紧菜单顶部与列表底部多余空白，让列表区更舒展且淡出边缘紧贴底部 */
+.site-region--leftbar .site-region__zone--body .widget-instance--menu {
+  padding-top: 8px;
+}
+
+.site-region--leftbar .site-region__zone--body > .widgets {
+  padding-bottom: 24px;
+}
