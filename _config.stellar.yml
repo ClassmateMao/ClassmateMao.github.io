@@ -21,34 +21,42 @@ leftbar:
       title: menu.blog
       icon: default:documents
       url: /
+      accent: '#D97706'
     - id: wiki
       title: 软件教程
       icon: default:notebook
       url: /wiki/
+      accent: '#0F766E'
     - id: categories
       title: menu.categories
       icon: default:category
       url: /categories/
+      accent: '#2563EB'
     - id: tags
       title: menu.tags
       icon: default:hashtag
       url: /tags/
+      accent: '#9333EA'
     - id: archives
       title: menu.archives
       icon: default:calendar
       url: /archives/
+      accent: '#B45309'
     - id: guestbook
       title: 留言板
       icon: default:to-comment
       url: /guestbook/
+      accent: '#E11D48'
     - id: friends
       title: menu.friends
       icon: default:link
       url: /friends/
+      accent: '#059669'
     - id: about
       title: menu.about
       icon: default:profile
       url: /about/
+      accent: '#475569'
   footer:
     actions:
       - type: link
@@ -112,19 +120,19 @@ article:
   listing:
     show_tags: true
   category_colors:
-    技术分享: '#2196f3'
-    软件教程: '#00bcd4'
-    效率工具: '#ff9800'
+    技术分享: '#0F766E'
+    软件教程: '#D97706'
+    效率工具: '#C2410C'
   show_reading_time: true
   related_posts_limit: 5
 
 appearance:
-  preset: glass
+  preset: minimal
   color_scheme: auto
   colors:
-    primary: hsl(199 92% 52%)
-    accent: hsl(18 96% 56%)
-    link: hsl(207 90% 54%)
+    primary: hsl(34 88% 48%)
+    accent: hsl(14 82% 54%)
+    link: hsl(198 72% 38%)
 
 # 评论配置（Giscus - 基于 GitHub Discussions）
 # 启用步骤：创建公开仓库并开启 Discussions 后，访问 https://giscus.app/zh-CN 获取 data-repo-id 与 data-category-id 填入下方即可生效
@@ -154,6 +162,9 @@ comments:
   #   pageview: false
 
 features:
+  lightbox:
+    enabled: true
+    selector: '.md-text.content p>img, .timenode p>img'
   color_scheme_switch:
     enabled: true
   card_hover:

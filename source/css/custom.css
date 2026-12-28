@@ -7,7 +7,7 @@
   padding-right: 4px;
   margin-right: -4px;
   scrollbar-width: thin;
-  scrollbar-color: rgba(100, 110, 125, 0.38) transparent;
+  scrollbar-color: rgba(120, 108, 92, 0.34) transparent;
   -webkit-mask-image: none;
   mask-image: none;
 }
@@ -22,12 +22,12 @@
 }
 
 .site-region--leftbar .site-region__zone--body::-webkit-scrollbar-thumb {
-  background: rgba(100, 110, 125, 0.36);
+  background: rgba(120, 108, 92, 0.34);
   border-radius: 999px;
 }
 
 .site-region--leftbar .site-region__zone--body:hover::-webkit-scrollbar-thumb {
-  background: rgba(100, 110, 125, 0.62);
+  background: rgba(120, 108, 92, 0.58);
 }
 
 /* 仅下方有更多内容（处于顶部）：底部 84px 明显渐隐 */
@@ -113,7 +113,7 @@
   text-align: center;
   overflow-x: auto;
   scrollbar-width: thin;
-  scrollbar-color: rgba(100, 110, 125, 0.36) transparent;
+  scrollbar-color: rgba(120, 108, 92, 0.34) transparent;
 }
 
 .md-text pre.mermaid::-webkit-scrollbar {
@@ -121,7 +121,7 @@
 }
 
 .md-text pre.mermaid::-webkit-scrollbar-thumb {
-  background: rgba(100, 110, 125, 0.36);
+  background: rgba(120, 108, 92, 0.34);
   border-radius: 999px;
 }
 
@@ -170,7 +170,7 @@
 .md-table-scroll {
   overflow-x: auto;
   scrollbar-width: thin;
-  scrollbar-color: rgba(100, 110, 125, 0.36) transparent;
+  scrollbar-color: rgba(120, 108, 92, 0.34) transparent;
 }
 
 .md-table-scroll::-webkit-scrollbar {
@@ -178,7 +178,7 @@
 }
 
 .md-table-scroll::-webkit-scrollbar-thumb {
-  background: rgba(100, 110, 125, 0.36);
+  background: rgba(120, 108, 92, 0.34);
   border-radius: 999px;
 }
 
@@ -209,4 +209,10 @@
 .md-table-scroll > table:not([class]) td code {
   white-space: normal;
   word-break: break-all;
+}
+
+/* 文章图片鼠标悬停显示放大镜指针，提示可点击灯箱放大 */
+.md-text.content p > img,
+.timenode p > img {
+  cursor: zoom-in;
 }
