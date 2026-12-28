@@ -125,6 +125,10 @@ article:
     效率工具: '#C2410C'
   show_reading_time: true
   related_posts_limit: 5
+  footer:
+    share:
+      - qrcode
+      - email
 
 appearance:
   preset: minimal
