@@ -1,5 +1,5 @@
 ---
-title: 渲染效果全面测试：公式、流程图、代码与图片
+title: 渲染效果与自建图床全面验证
 categories:
   - 技术分享
 tags:
@@ -7,20 +7,30 @@ tags:
   - Stellar
   - KaTeX
   - Mermaid
-description: 用于验证本站 KaTeX 数学公式、Mermaid 流程图与时序图、多语言代码高亮与复制、图片灯箱、表格及 Stellar 标签组件的渲染效果。
+  - 图床
+description: 集中验证自建 GitHub + jsDelivr 图床图片加载与灯箱放大，以及 KaTeX 公式、Mermaid 流程图/时序图、代码高亮、表格、提示块与 Giscus 评论。
+cover: https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/demo-banner.png
 render:
   diagrams: mermaid
 abbrlink: 1233ccea
-date: 2026-12-28 19:00:00
+date: 2026-12-28 19:10:00
 ---
 
-本文用于集中测试博客中各类技术写作元素的渲染效果，确认公式、图表、代码、图片与排版组件均正常工作。
+本文用于在线上环境集中验证 **自建 GitHub 图床** 及博客各类技术写作元素的渲染效果，方便对照检查每一项功能。
 
-## 1. KaTeX 数学公式
+## 1. 自建图床图片与灯箱放大
 
-行内公式示例：质能方程 $E = mc^2$，欧拉恒等式 $e^{i\pi} + 1 = 0$，以及希腊字母 $\alpha + \beta = \gamma$。
+以下图片均托管于自建仓库 `ClassmateMao/blog-images`，通过 `gcore.jsdelivr.net` 加速分发（点击图片可触发灯箱放大预览）：
 
-块级公式示例（求和与高斯积分）：
+![博客技术栈横幅图（自建图床）](https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/demo-banner.png)
+
+![博主头像测试图（自建图床）](https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/test-avatar.png)
+
+## 2. KaTeX 数学公式
+
+行内公式示例：质能方程 $E = mc^2$，欧拉恒等式 $e^{i\pi} + 1 = 0$，以及常见变量 $\alpha + \beta = \gamma$。
+
+块级公式示例（平方和、高斯积分与矩阵）：
 
 $$
 \sum_{i=1}^{n} i^2 = \frac{n(n+1)(2n+1)}{6}
@@ -30,8 +40,6 @@ $$
 \int_{-\infty}^{+\infty} e^{-x^2}\,dx = \sqrt{\pi}
 $$
 
-矩阵示例：
-
 $$
 A = \begin{pmatrix}
 a_{11} & a_{12} \\
@@ -39,17 +47,17 @@ a_{21} & a_{22}
 \end{pmatrix}
 $$
 
-## 2. Mermaid 流程图与时序图
+## 3. Mermaid 流程图与时序图
 
 ### 流程图（Flowchart）
 
 ```mermaid
 flowchart LR
-  A[本地编写 Markdown] --> B{预览检查}
-  B -->|发现问题| A
-  B -->|效果正常| C[git push 到 main]
-  C --> D[GitHub Actions 自动构建]
-  D --> E[发布到 GitHub Pages]
+  A[截图粘贴 PicGo] --> B[上传至 blog-images]
+  B --> C[获取 jsDelivr 链接]
+  C --> D[写入 Markdown 文章]
+  D --> E[git push 自动部署]
+  E --> F[GitHub Pages 上线]
 ```
 
 ### 时序图（Sequence Diagram）
@@ -58,14 +66,17 @@ flowchart LR
 sequenceDiagram
   participant U as 读者浏览器
   participant P as GitHub Pages
-  participant G as Giscus / Discussions
-  U->>P: 访问博客文章
-  P-->>U: 返回静态 HTML / KaTeX / Mermaid
+  participant C as jsDelivr 图床 CDN
+  participant G as Giscus 评论
+  U->>P: 访问博客页面
+  P-->>U: 返回静态 HTML / CSS / KaTeX / Mermaid
+  U->>C: 并行加载文章配图
+  C-->>U: 返回加速后的图片
   U->>G: 加载或提交评论
-  G-->>U: 同步展示评论列表
+  G-->>U: 同步 Discussions 评论
 ```
 
-## 3. 代码高亮与一键复制
+## 4. 代码高亮与一键复制
 
 Python 示例：
 
@@ -80,32 +91,40 @@ def fibonacci(n: int) -> list[int]:
 print(fibonacci(8))
 ```
 
-PowerShell / Bash 示例：
+YAML 配置示例（PicGo GitHub 图床）：
 
-```bash
-# 本地预览与构建常用命令
-hexo clean
-hexo generate
-hexo server
+```yaml
+repo: ClassmateMao/blog-images
+branch: main
+path: img/
+customUrl: https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images
 ```
 
-## 4. 图片渲染与点击放大（灯箱）
+Bash / PowerShell 发布命令：
 
-本地站点图片测试（点击可触发 Fancybox 灯箱放大）：
+```bash
+hexo new "文章标题"
+git add .
+git commit -m "post: publish new article"
+git push
+```
 
-![博主本地头像示例](/images/avatar.png)
+## 5. 表格、引用、清单与 Stellar 提示组件
 
-## 5. 表格、引用与 Stellar 提示组件
+> 这是一段引用块：写软件教程时常用来标注适用版本、前置条件或参考文档来源。
 
-> 这是一段引用块：写软件教程时常用来标注重要前提、版本说明或参考来源。
-
-| 功能模块 | 使用技术 | 状态 |
+| 验证项目 | 使用方案 | 状态 |
 | :--- | :--- | :---: |
+| 自建图床 | `ClassmateMao/blog-images` + `gcore.jsdelivr.net` | 已启用 |
 | 数学公式 | `@traptitech/markdown-it-katex` + KaTeX CSS | 已启用 |
-| 流程图/时序图 | `scripts/mermaid-block.js` + Mermaid v11 | 已启用 |
+| 流程图与时序图 | `scripts/mermaid-block.js` + Mermaid v11 | 已启用 |
 | 固定短链接 | `hexo-abbrlink`（CRC32 Hex） | 已启用 |
-| 自动部署 | GitHub Actions (`deploy.yml`) | 已启用 |
+| 自动构建部署 | GitHub Actions（`deploy.yml`） | 已启用 |
 
-{% note color:blue 提示 "这是 Stellar 内置的 **Note 提示块**，写软件教程时非常适合用来放注意事项或避坑提醒。" %}
+- [x] 自建 GitHub 图床与 CDN 加速已验证
+- [x] KaTeX 数学公式与 Mermaid 图表已验证
+- [x] 代码高亮、表格与 Stellar 提示块已验证
 
-{% note color:amber 注意 "推送代码后约 30 秒，GitHub Actions 会自动重新构建并更新线上站点。" %}
+{% note color:blue 提示 "这是 Stellar 内置的 **Note 提示块**，支持 **Markdown** 与 `行内代码`，适合放教程要点。" %}
+
+{% note color:amber 评论测试 "如果你已完成 Giscus App 安装，欢迎直接滑到本文最下方发一条测试评论验证互动功能！" %}

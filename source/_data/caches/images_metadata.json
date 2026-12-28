@@ -20,6 +20,68 @@
         ]
       }
     },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images@main/img/demo-banner.png": {
+      "updatedAt": "2026-12-28T11:11:27.102Z",
+      "error": "HTTP 404",
+      "retryAfter": 1798542687102
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images@main/img/test-avatar.png": {
+      "updatedAt": "2026-12-28T11:11:25.781Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 460,
+        "height": 460
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          0,
+          0,
+          96.8499,
+          1
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/demo-banner.png": {
+      "updatedAt": "2026-12-28T11:12:46.640Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 960,
+        "height": 400
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          192.9968,
+          39.079,
+          90.9813,
+          0.998
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/test-avatar.png": {
+      "updatedAt": "2026-12-28T11:12:47.105Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 460,
+        "height": 460
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          0,
+          0,
+          96.8499,
+          1
+        ]
+      }
+    },
     "https://github.com/ClassmateMao.png": {
       "updatedAt": "2026-12-28T10:10:42.345Z",
       "error": "The operation was aborted due to timeout",
