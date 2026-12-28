@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "images": {
+    "https://classmatemao.github.io/images/avatar.png": {
+      "updatedAt": "2026-12-28T10:25:55.536Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 460,
+        "height": 460
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          0,
+          0,
+          96.8499,
+          1
+        ]
+      }
+    },
+    "https://github.com/ClassmateMao.png": {
+      "updatedAt": "2026-12-28T10:10:42.345Z",
+      "error": "The operation was aborted due to timeout",
+      "retryAfter": 1798539042345
+    },
+    "https://github.com/xaoxuu.png": {
+      "updatedAt": "2026-12-28T10:10:42.327Z",
+      "error": "The operation was aborted due to timeout",
+      "retryAfter": 1798539042327
+    },
+    "https://hexo.io/icon/favicon-196x196.png": {
+      "updatedAt": "2026-12-28T10:10:28.041Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 196,
+        "height": 196
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          203.2556,
+          65.5444,
+          77.761,
+          1
+        ]
+      }
+    }
+  }
+}

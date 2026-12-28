@@ -1,0 +1,166 @@
+# Stellar 2.0.0 主题配置（覆盖项写在此处）
+# 完整默认配置请参考: node_modules/hexo-theme-stellar/_config.yml
+# 官方文档: https://xaoxuu.com/wiki/stellar/
+
+leftbar:
+  enabled: true
+  default_state: expanded
+  brand:
+    search: true
+    style: regular
+    ghuser: ClassmateMao
+    image:
+      src: /images/avatar.png
+      variant: avatar
+    name: ClassmateMao
+    tagline: 技术分享 · 软件教程
+    href: /
+  menu_columns: 1
+  menu:
+    - id: post
+      title: menu.blog
+      icon: default:documents
+      url: /
+    - id: wiki
+      title: 软件教程
+      icon: default:notebook
+      url: /wiki/
+    - id: categories
+      title: menu.categories
+      icon: default:category
+      url: /categories/
+    - id: tags
+      title: menu.tags
+      icon: default:hashtag
+      url: /tags/
+    - id: archives
+      title: menu.archives
+      icon: default:calendar
+      url: /archives/
+    - id: guestbook
+      title: 留言板
+      icon: default:to-comment
+      url: /guestbook/
+    - id: friends
+      title: menu.friends
+      icon: default:link
+      url: /friends/
+    - id: about
+      title: menu.about
+      icon: default:profile
+      url: /about/
+  footer:
+    actions:
+      - type: link
+        icon: default:github
+        title: GitHub
+        url: https://github.com/ClassmateMao
+      - type: link
+        icon: default:to-comment
+        title: 留言板
+        url: /guestbook/
+      - type: link
+        icon: default:rss
+        title: RSS 订阅
+        url: /atom.xml
+      - type: spacer
+      - type: dropdown
+        icon: default:theme
+        title: 切换明暗主题
+        items:
+          - type: button
+            title: 浅色模式
+            onclick: "window.setColorScheme && window.setColorScheme('light')"
+          - type: button
+            title: 深色模式
+            onclick: "window.setColorScheme && window.setColorScheme('dark')"
+          - type: button
+            title: 跟随系统
+            onclick: "window.setColorScheme && window.setColorScheme('auto')"
+
+footer:
+  sitemap:
+    - title: 博客
+      items:
+        - '[近期发布](/)'
+        - '[分类](/categories/)'
+        - '[标签](/tags/)'
+        - '[归档](/archives/)'
+    - title: 教程
+      items:
+        - '[软件教程专栏](/wiki/)'
+        - '[常用软件教程指南](/wiki/software-guide/)'
+    - title: 交流
+      items:
+        - '[留言板](/guestbook/)'
+        - '[友链](/friends/)'
+        - '[关于本站](/about/)'
+        - '[GitHub](https://github.com/ClassmateMao)'
+
+profiles:
+  wiki_index:
+    active_menu: wiki
+  error:
+    path: /404.html
+    image: https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/404/1c830bfcd517d.svg
+    comments:
+      enabled: true
+      title: 页面走丢了？欢迎在此留言反馈
+
+article:
+  style: tech
+  listing:
+    show_tags: true
+  category_colors:
+    技术分享: '#2196f3'
+    软件教程: '#00bcd4'
+    效率工具: '#ff9800'
+  show_reading_time: true
+  related_posts_limit: 5
+
+appearance:
+  preset: glass
+  color_scheme: auto
+  colors:
+    primary: hsl(199 92% 52%)
+    accent: hsl(18 96% 56%)
+    link: hsl(207 90% 54%)
+
+# 评论配置（Giscus - 基于 GitHub Discussions）
+# 启用步骤：创建公开仓库并开启 Discussions 后，访问 https://giscus.app/zh-CN 获取 data-repo-id 与 data-category-id 填入下方即可生效
+comments:
+  provider: giscus
+  title: 欢迎留言交流
+  giscus:
+    data-repo: ClassmateMao/ClassmateMao.github.io
+    data-repo-id: "R_kgDOWkzA_Q"
+    data-category: Announcements
+    data-category-id: "DIC_kwDOWkzA_c4DOki2"
+    data-mapping: pathname
+    data-strict: 0
+    data-reactions-enabled: 1
+    data-emit-metadata: 0
+    data-input-position: top
+    data-theme: preferred_color_scheme
+    data-lang: zh-CN
+    data-loading: lazy
+    crossorigin: anonymous
+  # 如以后希望游客免 GitHub 登录评论，可将 provider 改为 twikoo 或 waline 并取消下方对应注释填写服务端地址：
+  # twikoo:
+  #   envId: https://你的-twikoo-地址
+  # waline:
+  #   serverURL: https://你的-waline-地址
+  #   commentCount: true
+  #   pageview: false
+
+features:
+  color_scheme_switch:
+    enabled: true
+  card_hover:
+    spotlight: true
+  heti:
+    enabled: true
+  math:
+    provider: katex
+  diagrams:
+    provider: mermaid
