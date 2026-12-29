@@ -2,7 +2,7 @@ name: Feko 线缆 EMC 仿真实战
 tagline: 从 MoM + MTL 原理到整车级线束混合仿真
 description: Altair Feko 线缆 EMC 仿真笔记与实操算例：涵盖多尺度原理、无屏蔽线缆 RE/RS、屏蔽层趋肤效应、双芯串扰 S 参数（含官方手册勘误）与 3D 整车混合仿真。
 cover: https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-wiki-cover.jpg
-icon: https://gcore.jsdelivr.net/gh/ClassmateMao/blog-images/img/feko/feko-wiki-icon.png
+icon: /images/feko-wiki-icon.png
 tags:
   - Feko
   - 电磁兼容
