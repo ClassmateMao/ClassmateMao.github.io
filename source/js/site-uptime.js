@@ -18,7 +18,10 @@
   function render() {
     const el = document.getElementById('site-uptime');
     if (!el) return;
-    el.textContent = formatUptime();
+    const text = formatUptime();
+    if (el.textContent !== text) {
+      el.textContent = text;
+    }
   }
 
   if (document.readyState === 'loading') {
@@ -27,9 +30,8 @@
     render();
   }
 
-  setInterval(render, 1000);
-
-  // 适配 Stellar 局部无刷新跳转
-  const observer = new MutationObserver(render);
-  observer.observe(document.documentElement, { childList: true, subtree: true });
+  window.setInterval(render, 1000);
+  window.addEventListener('popstate', function () {
+    window.setTimeout(render, 120);
+  });
 })();
